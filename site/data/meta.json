@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T18:16:32.584Z",
-  "count": 3367,
+  "updatedAt": "2026-12-21T09:58:24.358Z",
+  "count": 3365,
   "queryCount": 49,
   "source": "GitHub Search API",
   "categories": [
@@ -18,7 +18,7 @@
       "icon": "plug",
       "color": "#0A84FF",
       "desc": "Model Context Protocol 服务端与客户端",
-      "count": 401
+      "count": 407
     },
     {
       "slug": "agent",
@@ -26,7 +26,7 @@
       "icon": "bot",
       "color": "#FF7A45",
       "desc": "自主智能体、编码代理、多智能体框架",
-      "count": 864
+      "count": 862
     },
     {
       "slug": "skills",
@@ -34,7 +34,7 @@
       "icon": "blocks",
       "color": "#30B0C7",
       "desc": "Claude Skills / Agent Skills / 提示词技能",
-      "count": 425
+      "count": 429
     },
     {
       "slug": "frontend",
@@ -42,7 +42,7 @@
       "icon": "layout",
       "color": "#FF375F",
       "desc": "框架、组件库、设计系统与 CSS",
-      "count": 638
+      "count": 639
     },
     {
       "slug": "backend",
@@ -50,7 +50,7 @@
       "icon": "server",
       "color": "#34C759",
       "desc": "Web 框架、API、微服务",
-      "count": 1077
+      "count": 1078
     },
     {
       "slug": "mobile",
@@ -58,7 +58,7 @@
       "icon": "phone",
       "color": "#FF9F0A",
       "desc": "iOS / Android / 跨平台 / 桌面应用",
-      "count": 640
+      "count": 645
     },
     {
       "slug": "devops",
@@ -66,7 +66,7 @@
       "icon": "cloud",
       "color": "#5E5CE6",
       "desc": "容器、K8s、CI/CD、可观测性",
-      "count": 412
+      "count": 416
     },
     {
       "slug": "database",
@@ -74,7 +74,7 @@
       "icon": "database",
       "color": "#00A6A6",
       "desc": "关系型、NoSQL、向量与搜索引擎",
-      "count": 268
+      "count": 271
     },
     {
       "slug": "security",
@@ -82,7 +82,7 @@
       "icon": "shield",
       "color": "#FF453A",
       "desc": "渗透、审计、加密与漏洞研究",
-      "count": 290
+      "count": 294
     },
     {
       "slug": "system",
@@ -90,7 +90,7 @@
       "icon": "cpu",
       "color": "#8E8E93",
       "desc": "操作系统、编译器、Rust/C++ 基础设施",
-      "count": 307
+      "count": 306
     },
     {
       "slug": "data",
@@ -114,7 +114,7 @@
       "icon": "book",
       "color": "#FFCC00",
       "desc": "Awesome 清单、教程、面试、路线图",
-      "count": 733
+      "count": 736
     },
     {
       "slug": "productivity",
@@ -122,7 +122,7 @@
       "icon": "bolt",
       "color": "#00C7BE",
       "desc": "CLI 工具、自动化、self-hosted 应用",
-      "count": 913
+      "count": 922
     },
     {
       "slug": "opensource",
@@ -130,7 +130,7 @@
       "icon": "heart",
       "color": "#FF6482",
       "desc": "社区活跃、文档完善的高质量开源项目",
-      "count": 1424
+      "count": 1425
     }
   ],
   "languages": [
@@ -140,43 +140,43 @@
     ],
     [
       "TypeScript",
-      630
+      627
     ],
     [
       "JavaScript",
-      317
+      322
     ],
     [
       "Go",
-      281
+      285
     ],
     [
       "Rust",
-      218
+      221
     ],
     [
       "C++",
-      164
+      163
     ],
     [
       "Java",
-      144
+      142
     ],
     [
       "Swift",
-      109
+      108
     ],
     [
       "Kotlin",
-      107
+      106
     ],
     [
       "Jupyter Notebook",
-      79
+      80
     ],
     [
       "HTML",
-      56
+      55
     ],
     [
       "Shell",
@@ -184,11 +184,11 @@
     ],
     [
       "C",
-      45
+      47
     ],
     [
       "C#",
-      38
+      35
     ],
     [
       "Ruby",
@@ -196,7 +196,7 @@
     ],
     [
       "CSS",
-      17
+      16
     ],
     [
       "PHP",
@@ -208,7 +208,7 @@
     ],
     [
       "Dart",
-      11
+      10
     ],
     [
       "Markdown",
