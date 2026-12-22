@@ -60,6 +60,9 @@
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: hidden; }
 body {
   margin: 0;
+
+/* 菜单/导航图标不拦截点击，点击落到按钮本身 */
+}#menuBtn svg, .nav-item svg, .tabbar-item svg, .icon-btn svg { pointer-events: none; }body {
   font-family: var(--font);
   background: var(--bg);
   color: var(--text);
