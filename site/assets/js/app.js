@@ -22,7 +22,7 @@
     guide: '第一次用 GitHub 导航站？四步上手、术语小抄与常见问题。',
     docs: 'Orbit 站内完整文档：登录、GitHub 连接、源码浏览、部署与内置脚本。',
     install: '按 Windows、macOS、Linux、Android、iOS 与网页版分类的下载安装指南。',
-    account: '邮箱 / 手机验证码登录、云同步与 GitHub 账号连接。',
+    account: '邮箱验证码登录、本地同步与 GitHub 账号连接。',
     source: '浏览 GitHub 仓库源代码、文件树、README、提交与 Releases。',
     repo: '查看开源项目完整详情、README、统计、许可证与 GitHub 入口。',
     ai: '精选 AI 工具导航：对话、编程、图像、开源模型与效率工具。',
@@ -820,7 +820,7 @@
     if (e.target.id === 'cmdkOverlay') closeCmdk();
     if (e.target.id === 'modalOverlay') closeModal();
     if (e.target.id === 'drawerScrim') closeDrawer();
-    if (e.target.id === 'sidebarScrim' || e.target.id === 'menuBtn') toggleSidebar();
+    if (e.target.closest && e.target.closest('#menuBtn, #sidebarScrim')) toggleSidebar();
     if (e.target.closest('#topSearchBtn')) openCmdk();
     if (e.target.closest('#smartInstallBtn')) go('#/install');
     if (e.target.closest('#guideBtn')) go('#/guide');
